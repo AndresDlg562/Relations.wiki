@@ -1,13 +1,13 @@
 # Relations
 
 ## Equipo
-* Jesús Alonso Galaz Reyes	
+* Jesús Alonso Galaz Reyes  
 $~~~~~$ Arquitectura y diseño - UX/UI
-* Héctor Jesús Tamez Treviño	
+* Héctor Jesús Tamez Treviño  
 $~~~~~$ Backend developer - Frontend developer	
-* Diego Emilio Rodríguez Orozco
+* Diego Emilio Rodríguez Orozco  
 $~~~~~$ Frontend developer - Analista de datos
-* Andrés Emiliano de la Garza Rosales	
+* Andrés Emiliano de la Garza Rosales  
 $~~~~~$ AI - Backend developer
 * David Emiliano González López  
 $~~~~~$ UX/UI - Frontend developer
