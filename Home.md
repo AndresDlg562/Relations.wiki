@@ -4,7 +4,7 @@
 * Jesús Alonso Galaz Reyes  
 $~~~~~$ Arquitectura y Patrones de Diseño - UX/UI
 * Héctor Jesús Tamez Treviño  
-$~~~~~$ Backend developer - Frontend developer	
+$~~~~~$ Frontend developer - Backend developer 	
 * Diego Emilio Rodríguez Orozco  
 $~~~~~$ Frontend developer - Analista de datos
 * Andrés Emiliano de la Garza Rosales  
