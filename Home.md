@@ -1,7 +1,7 @@
 # Relations
 
 ## Equipo
-* Jesús Alonso Galaz Reyes  
+*** Jesús Alonso Galaz Reyes  **
 $~~~~~$ Arquitectura y diseño - UX/UI
 * Héctor Jesús Tamez Treviño  
 $~~~~~$ Backend developer - Frontend developer	
