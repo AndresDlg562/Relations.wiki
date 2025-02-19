@@ -1,11 +1,12 @@
 # Relations
 
 ## Equipo
-* Jesús Alonso Galaz Reyes		
+* Jesús Alonso Galaz Reyes	
 * Héctor de Jesús Tamez Treviño		
 * Diego Emilio Rodríguez Orozco		
 * Andrés Emiliano de la Garza Rosales	
 * David Emiliano González López 	
+* * UX / UI 
 ## Misión
 Mejorar la comunicación entre personas, dando más tiempo a todas las partes para enfocarse en lo que son mejores.
 ## Visión
