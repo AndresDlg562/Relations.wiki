@@ -5,7 +5,7 @@
 * Héctor de Jesús Tamez Treviño		
 * Diego Emilio Rodríguez Orozco		
 * Andrés Emiliano de la Garza Rosales	
-* David Emiliano González López 	
+* David Emiliano González López  
   &nbsp UX / UI / Frontend
 ## Misión
 Mejorar la comunicación entre personas, dando más tiempo a todas las partes para enfocarse en lo que son mejores.
