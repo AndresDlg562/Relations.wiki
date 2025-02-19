@@ -13,4 +13,4 @@ Desarrollar una plataforma inteligente de análisis de llamadas que transforme d
 ## Valores
 * Privacidad
 * Responsabilidad
-* 
+* Confiabilidad
