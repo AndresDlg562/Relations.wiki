@@ -2,11 +2,15 @@
 
 ## Equipo
 * Jesús Alonso Galaz Reyes	
-* Héctor Jesús Tamez Treviño		
-* Diego Emilio Rodríguez Orozco		
+$~~~~~$ Arquitectura y diseño - UX/UI
+* Héctor Jesús Tamez Treviño	
+$~~~~~$ Backend developer - Frontend developer	
+* Diego Emilio Rodríguez Orozco
+$~~~~~$ Frontend developer - Analista de datos
 * Andrés Emiliano de la Garza Rosales	
+$~~~~~$ AI - Backend developer
 * David Emiliano González López  
-$~~~~~$ UX / UI / Frontend
+$~~~~~$ UX/UI - Frontend developer
 ## Misión
 Mejorar la comunicación entre personas, dando más tiempo a todas las partes para enfocarse en lo que son mejores.
 ## Visión
