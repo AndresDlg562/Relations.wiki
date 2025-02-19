@@ -7,6 +7,10 @@
 * Andrés Emiliano de la Garza Rosales	
 * David Emiliano González López 	
 ## Misión
+Mejorar la comunicación entre personas, dando más tiempo a todas las partes para enfocarse en lo que son mejores.
 ## Visión
 Desarrollar una plataforma inteligente de análisis de llamadas que transforme datos de voz en información valiosa, mejorando la experiencia del cliente y la eficiencia operativa
 ## Valores
+* Privacidad
+* Responsabilidad
+* 
