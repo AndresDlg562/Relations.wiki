@@ -2,7 +2,7 @@
 
 ## Equipo
 * Jesús Alonso Galaz Reyes  
-$~~~~~$ Arquitectura y diseño - UX/UI
+$~~~~~$ Arquitectura y Patrones de Diseño - UX/UI
 * Héctor Jesús Tamez Treviño  
 $~~~~~$ Backend developer - Frontend developer	
 * Diego Emilio Rodríguez Orozco  
