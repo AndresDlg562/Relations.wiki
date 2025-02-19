@@ -2,7 +2,7 @@
 
 ## Equipo
 * Jesús Alonso Galaz Reyes	
-* Héctor de Jesús Tamez Treviño		
+* Héctor Jesús Tamez Treviño		
 * Diego Emilio Rodríguez Orozco		
 * Andrés Emiliano de la Garza Rosales	
 * David Emiliano González López  
